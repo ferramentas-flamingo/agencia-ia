@@ -1,32 +1,36 @@
-# Dra Mariana Saulle — Flamingo
+# Dra. Mariana Saulle — Flamingo
 
 - **profileId mLabs:** ext_NzQyNDQ3OQ.89KekfN_sWTwz6GvXk-MDv
-- **Pasta no Drive:** (link)
-- **Brand kit Canva:** (nome/link)
-- **Responsável na agência:**
-- **Contato do cliente / quem aprova:**
-- **Frequência:** (ex.: 3 feed + 5 stories por semana)
-- **Redes:** (Instagram, Facebook, TikTok, LinkedIn...)
+- **Pasta no Drive:** https://drive.google.com/drive/folders/1wTPP90LAMzc3xApB5VqATOpy66leR0ch
+- **Doc de referência de estilo:** ROTEIROS DEZEMBRO.docx (12 roteiros de reels, dez/2026)
+- **Frequência:** (a confirmar)
+- **CTA padrão:** "Clique no link da bio e agende sua avaliação em Sorocaba."
 
 ## Negócio
-O que vende, para quem, diferencial, região.
+Médica de **oculoplástica** em Sorocaba. Procedimentos citados: blefaroplastia, laser de CO₂ (região dos olhos), enxerto de gordura, sobrancelha e pálpebra.
 
 ## Público / persona
-Quem é, dores, desejos, objeções.
+Mulheres de 35 a 40+ anos (inclusive na perimenopausa) com queixa de "olhar cansado", pálpebra caída, rugas ao redor dos olhos. Medos frequentes: anestesia, dor no laser, manchar (melasma), prejudicar a visão, cicatriz.
 
 ## Tom de voz
-3 adjetivos + exemplos de frases que SIM e que NÃO.
+Primeira pessoa, **acolhedora, honesta e didática**: explica o mecanismo de forma simples, desmonta crenças ("nem sempre é para tirar"), admite limites ("para você, não" também é resposta), sem promessas. Frases curtas, tom de conversa de consultório.
+
+## Estrutura de roteiro que funciona
+- Cada roteiro tem uma **função**: Descoberta, Confiança ou Autoridade.
+- Gancho com a dúvida ou o medo real da paciente (muitas vezes tirado dos comentários).
+- Mecanismo explicado → limites e riscos ditos com clareza → convite para avaliação.
+- Legenda curta (2 frases) + CTA + 3 a 4 hashtags, sempre com #oculoplastica e #sorocaba.
+- Referências de criadores: Guy Massry, Dra. Carolina Angeloni, Dra. Ana Carla Nery.
 
 ## Pilares de conteúdo
-1. 
-2. 
-3. 
+1. Descoberta: o que muda no olhar e por quê (rugas, volume, perimenopausa)
+2. Confiança: medos e cuidados (anestesia, dor, pós-operatório, melhor momento)
+3. Autoridade: indicação correta, a complexidade da pálpebra, quando não fazer
+4. Reflexão/sazonal (ex.: série "Pálpebras e Movimentos")
 
 ## Regras do cliente
-Palavras proibidas, temas sensíveis, regras do conselho de classe (CFM, CRO, CRP etc.), uso de hashtags e emojis.
-
-## Datas importantes
-Aniversário da empresa, campanhas, sazonalidade.
+- Normas do CFM: **sem promessa de resultado, sem antes e depois sensacionalista, sem preço**, sempre reforçar avaliação individual.
+- Sempre citar riscos e limites quando falar de procedimento.
 
 ## Histórico / aprendizados
-O que funcionou, o que não funcionou (atualizar após cada relatório mensal).
+(atualizar após cada relatório mensal)
