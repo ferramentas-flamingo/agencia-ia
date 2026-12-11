@@ -1,13 +1,15 @@
 # Lockhome — Flamingo
 
-- **profileId mLabs:** sem perfil próprio no mLabs
+- **Cliente separado** da Homex (outra empresa), mas com **o mesmo conteúdo**.
+- **Instagram:** próprio. **Não é gerenciado pelo mLabs, de propósito.** Rotinas, relatórios e envio para aprovação do mLabs NÃO se aplicam à Lockhome.
 - **Pasta no Drive:** https://drive.google.com/drive/folders/1GNmy0TX9pm-w_MkNMmVjzZggwLFe80NA
 
 ## Como funciona
-Lockhome e Homex são **empresas diferentes com o mesmo conteúdo**: as duas revendem as fechaduras digitais **Philips EasyKey** e usam as mesmas pautas, legendas, vídeos e artes.
-
-**Para qualquer tarefa de conteúdo da Lockhome, use a ficha da Homex: `flamingo/clientes/homex.md`.** Produza uma vez e use nas duas.
+- É um **e-commerce** de fechaduras digitais **Philips EasyKey**. O tráfego principal vem do **Google** (feito pelo cliente).
+- O papel da Flamingo é **entregar o conteúdo e postar** no Instagram da Lockhome, para a pessoa responsável pelo tráfego **impulsionar** os posts.
+- **Conteúdo:** o mesmo da Homex. Para tom de voz, pilares e modelos de produto, use `flamingo/clientes/homex.md`. Produza uma vez e use nas duas.
 
 ## Específico da Lockhome
 - Material no Drive: vídeos de produto (Lockhome V1 a V10), capas por modelo (Philips 9300, 709, 610), pasta de anúncios (ADS) e material para o **Mercado Livre**.
-- Diferenças em relação à Homex (canal de venda, região, contato, @): (a preencher)
+- Pensando em impulsionamento: posts com produto em evidência, benefício claro e CTA de compra (site/Mercado Livre) tendem a funcionar melhor como anúncio. (proposta, validar)
+- Responsável pelo tráfego / contato: (a preencher)
