@@ -14,6 +14,7 @@ Atualizado em 11/12/2026. IDs do mLabs: use sempre o `profileId`, nunca o nome.
 | Vila Kairos | flamingo/clientes/vila-kairos.md | ext_NzQ1MDY2NA.zGC6y5RVMU6OfPgggUx5_T |
 | Dra Barbara | flamingo/clientes/dra-barbara.md | ext_NzQ1NjE0Ng.nHiIUVLk-vdvnPUriFBSU8 |
 | Gutierres | flamingo/clientes/gutierres.md | ext_NzQ5OTY3MQ.c8GbbLv7riTFsXI_XGDslz |
+| Lockhome | flamingo/clientes/lockhome.md | (não cadastrado no mLabs) |
 
 ## Trafion (lançamentos)
 | Cliente | Ficha | profileId mLabs |
