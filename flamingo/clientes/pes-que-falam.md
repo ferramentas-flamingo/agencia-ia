@@ -1,4 +1,4 @@
-# Método Pés Que Falam — Flamingo (⚠️ confirmar se não é Trafion)
+# Método Pés Que Falam — EX-CLIENTE (não agir)
 
 - **profileId mLabs:** ext_NzQ1MDY2Ng.Zsi4KW5Xfw2IaaogWPEqJ9 · Instagram @metodopesquefalam
 - **Pasta no Drive:** em outro drive compartilhado (não está na pasta de clientes da Flamingo)
