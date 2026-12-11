@@ -1,5 +1,7 @@
 # Homex — Flamingo
 
+> **Conteúdo compartilhado com a Lockhome** (empresa diferente, mesmo conteúdo). Tudo que for produzido a partir desta ficha serve às duas. Ver `flamingo/clientes/lockhome.md`.
+
 - **profileId mLabs:** ext_NzQyNDQ4MQ.z6CiQRrRtbmhoO-Hi52H-M
 - **Pasta no Drive:** https://drive.google.com/drive/folders/1GNGgvGD10eiTEov1AOjDCCLI1wzJSL8y (nenhum doc estratégico encontrado na pasta em 11/12/2026)
 - **Brand kit Canva:** (nome/link)

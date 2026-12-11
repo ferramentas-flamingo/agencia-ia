@@ -14,8 +14,10 @@ Atualizado em 11/12/2026. IDs do mLabs: use sempre o `profileId`, nunca o nome.
 | Vila Kairos | flamingo/clientes/vila-kairos.md | ext_NzQ1MDY2NA.zGC6y5RVMU6OfPgggUx5_T |
 | Dra Barbara | flamingo/clientes/dra-barbara.md | ext_NzQ1NjE0Ng.nHiIUVLk-vdvnPUriFBSU8 |
 | Gutierres | flamingo/clientes/gutierres.md | ext_NzQ5OTY3MQ.c8GbbLv7riTFsXI_XGDslz |
-| Lockhome | flamingo/clientes/lockhome.md | (não cadastrado no mLabs) |
+| Lockhome | flamingo/clientes/lockhome.md | (sem perfil próprio; conteúdo compartilhado com a Homex) |
 | Camila PSI (Psi Empoderada) | flamingo/clientes/camila-psi.md | ext_ODUxNDAwMQ.zcslotM_NxvV-oMVoIsJs0 |
+
+> **Homex + Lockhome:** empresas diferentes que revendem as fechaduras Philips EasyKey e **usam o mesmo conteúdo**. Pauta, legendas e artes são produzidas uma vez, a partir da ficha da Homex, e servem às duas. Não gerar conteúdo nem relatório em dobro.
 
 ## Trafion (lançamentos)
 | Cliente | Ficha | profileId mLabs |
