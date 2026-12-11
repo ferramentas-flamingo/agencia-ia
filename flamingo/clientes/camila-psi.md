@@ -1,4 +1,6 @@
-# Camila PSI — Trafion
+# Camila PSI — Flamingo
+
+> Cliente da **Flamingo** (confirmado em 11/12/2026). A ficha usa o modelo de lançamentos porque o trabalho envolve funil, congresso e mentorias. Use as skills `flamingo-*`.
 
 - **profileId mLabs:** ext_ODUxNDAwMQ.zcslotM_NxvV-oMVoIsJs0
 - **Pasta no Drive:** https://drive.google.com/drive/folders/1zWVZigNva1KOowqvJN8eQgDvIORS9WHe

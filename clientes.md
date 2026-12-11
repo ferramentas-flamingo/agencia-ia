@@ -15,6 +15,7 @@ Atualizado em 11/12/2026. IDs do mLabs: use sempre o `profileId`, nunca o nome.
 | Dra Barbara | flamingo/clientes/dra-barbara.md | ext_NzQ1NjE0Ng.nHiIUVLk-vdvnPUriFBSU8 |
 | Gutierres | flamingo/clientes/gutierres.md | ext_NzQ5OTY3MQ.c8GbbLv7riTFsXI_XGDslz |
 | Lockhome | flamingo/clientes/lockhome.md | (não cadastrado no mLabs) |
+| Camila PSI (Psi Empoderada) | flamingo/clientes/camila-psi.md | ext_ODUxNDAwMQ.zcslotM_NxvV-oMVoIsJs0 |
 
 ## Trafion (lançamentos)
 | Cliente | Ficha | profileId mLabs |
@@ -23,7 +24,6 @@ Atualizado em 11/12/2026. IDs do mLabs: use sempre o `profileId`, nunca o nome.
 | Eliziário | trafion/clientes/eliziario.md | ext_ODQ4NzIyNA.R0ezmCEpkMJXWCdWAGHBqW |
 | Dr Flávio | trafion/clientes/dr-flavio.md | ext_NzQyNDQ3Ng.qGMWNxp49w6_LJoDhhEHdm |
 | Liege Slomp | trafion/clientes/liege-slomp.md | ext_NzQ2NDc3NA.ogdIVX95BEQNfK2m3SsKjn |
-| Camila PSI | trafion/clientes/camila-psi.md | ext_ODUxNDAwMQ.zcslotM_NxvV-oMVoIsJs0 |
 
 ## Ex-clientes (não agir)
 | Cliente | Era de | profileId mLabs |
