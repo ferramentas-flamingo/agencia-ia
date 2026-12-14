@@ -7,11 +7,13 @@ description: Checagem diária da operação, com os posts agendados para hoje e 
 
 Somente leitura. Não altere nada.
 
-1. Leia `clientes.md` e considere apenas clientes ativos (ignore ex-clientes e "a identificar").
-2. Para cada cliente: `list_scheduled_posts` (hoje) e `list_schedule_logs` (últimas 24h, falhas).
-3. Verifique também `get_post_notifications` para avisos de canal desconectado.
+1. Leia `clientes.md` e considere apenas clientes ativos com profileId (ignore ex-clientes, "a identificar" e clientes fora do mLabs, como a Lockhome).
+2. `get_post_notifications` com todos os profileIds ativos: totais do dia (enviados, pendentes, erros).
+3. Para cada cliente, **uma chamada por vez** (o mLabs bloqueia muitas chamadas em paralelo com "Too Many Requests"; se acontecer, repita só a que falhou): `list_scheduled_posts` de hoje até daqui a 3 dias, sem filtro de status. Datas em UTC na resposta: converta para horário de Brasília (UTC−3).
+   Obs.: `list_schedule_logs` é de relatórios, não de posts. Não use para falhas de publicação.
 4. Entregue um resumo curto, separado por empresa:
-   - 🔴 Falhas e canais desconectados (ação necessária) primeiro
-   - 📅 Agendados de hoje: cliente, horário, formato
-   - Clientes sem nada agendado nos próximos 3 dias
+   - 🔴 Erros/falhas (status failed) primeiro
+   - 📅 Hoje: cliente, horário, formato, redes, ✅ publicado ou ⏳ aguardando
+   - Próximos 3 dias por cliente
+   - ⚠️ Clientes ativos sem nada agendado nos próximos 3 dias e, quando a ficha tiver calendário aprovado (ex.: IBTED), posts do calendário que não estão agendados
 5. Se não houver nenhum problema, diga isso em uma linha.
