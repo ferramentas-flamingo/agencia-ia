@@ -17,3 +17,6 @@ description: Sobe posts prontos para o mLabs e envia para aprovação do cliente
 4. Confira com `get_workflow` que cada item ficou no status esperado. Não repita uma criação que deu erro ambíguo sem verificar antes.
 5. Entregue: lista de itens criados + link de aprovação + mensagem curta pronta para mandar ao cliente no WhatsApp.
 6. Nunca publique direto.
+
+## Pacote de produção
+Antes de produzir, leia a seção "Pacote de produção" da ficha do cliente (identidade visual, modelos de design e vídeo, copy de referência) e siga o que estiver lá. Se a seção estiver vazia, avise que ainda não há modelo aprovado e siga o tom de voz e os pilares. Se a equipe aprovar um modelo novo na conversa, registre na ficha (regra de memória do CLAUDE.md).

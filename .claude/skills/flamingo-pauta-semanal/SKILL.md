@@ -20,3 +20,6 @@ Argumento: nome do cliente (e opcionalmente a semana; padrão = próxima segunda
 
 6. Ao final, 2 linhas: "por que esta pauta" (com base nos dados) e o que ficou de fora.
 7. Pergunte se quer gerar as legendas (`/flamingo-legendas`) ou criar as artes no Canva. Não agende nada.
+
+## Pacote de produção
+Antes de produzir, leia a seção "Pacote de produção" da ficha do cliente (identidade visual, modelos de design e vídeo, copy de referência) e siga o que estiver lá. Se a seção estiver vazia, avise que ainda não há modelo aprovado e siga o tom de voz e os pilares. Se a equipe aprovar um modelo novo na conversa, registre na ficha (regra de memória do CLAUDE.md).
