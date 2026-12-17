@@ -4,7 +4,7 @@
 
 - **profileId mLabs:** ext_NzQyNDQ4MQ.z6CiQRrRtbmhoO-Hi52H-M
 - **Pasta no Drive:** https://drive.google.com/drive/folders/1GNGgvGD10eiTEov1AOjDCCLI1wzJSL8y (nenhum doc estratégico encontrado na pasta em 11/12/2026)
-- **Brand kit Canva:** (nome/link)
+- **Brand kit Canva:** ver "Pacote de produção"
 - **Responsável na agência:**
 - **Contato do cliente / quem aprova:**
 - **Frequência:** proposta de 2 Reels por semana, de forma constante, sem pausas de 3 semanas (proposta a partir do mLabs, validar). Real: 13 Reels em 90 dias, cerca de 1 por semana, com pausas.
@@ -78,6 +78,36 @@ Período analisado: **12/09/2026 a 11/12/2026** (90 dias). Fonte: mLabs (list_pu
   - Sexta: 12:30 e 18:30
   - Sábado: 08:00 e 12:30
   - Domingo: 08:00 e 20:00
+
+## Pacote de produção
+> Preenchido ao longo do tempo. Sempre que a equipe aprovar um modelo novo, registrar aqui (regra de memória).
+
+### Identidade visual
+- **Status:** ❌ não encontrada no Drive nem como brand kit no Canva — equipe precisa subir a pasta "IDENTIDADE VISUAL" na pasta do cliente
+- **Cores:** (a preencher)
+- **Fontes:** (a preencher)
+- **Logos:** (link da pasta no Drive)
+- **Obs.:** mesma identidade de conteúdo usada pela Lockhome.
+
+### Modelos de design
+| Formato | Link do modelo (Canva) | Observações |
+|---|---|---|
+| Carrossel | | |
+| Estático | | |
+| Capa de Reels | | |
+| Story | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Modelos de vídeo
+| Tipo | Estrutura (gancho → desenvolvimento → CTA) | Duração | Referência |
+|---|---|---|---|
+| | | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Copy de referência
+Legendas aprovadas que funcionaram bem (colar texto + data + link do post).
 
 ## Histórico / aprendizados
 - Demonstração de recurso concreto (vídeo porteiro, câmera, bateria) performou muito melhor que os ganchos emocionais e de humor (proposta a partir do mLabs, validar).

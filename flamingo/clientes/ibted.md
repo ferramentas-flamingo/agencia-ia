@@ -49,5 +49,35 @@ Sociedade Brasileira de Diabetes, American Diabetes Association, "Um Diabético"
 ## Pendências com o cliente (doc de 18/11)
 Confirmar frase-guia, ordem de públicos, linhas, temas da equipe, calendário, bio/destaques, novo endereço, status do Android APS (link de inscrição com erro), site ibted.com fora do ar, link da lista de espera do Master Tech.
 
+## Pacote de produção
+> Preenchido ao longo do tempo. Sempre que a equipe aprovar um modelo novo, registrar aqui (regra de memória).
+
+### Identidade visual
+- **Status:** ✅ no Drive — pasta "06 - IDENTIDADE VISUAL": https://drive.google.com/drive/folders/1VS6BrS2fMZ8qHklgutcsRQZZ15z1nMTG
+- **Cores (extraídas do logo SVG):** azul-marinho `#003884` (principal) · verde `#93C100` (destaque) · cinza `#87878A` (apoio)
+- **Fontes:** (a preencher)
+- **Logos:** fundo branco [PNG](https://drive.google.com/file/d/1rtKlQn79gieBWTL6HXNlE8et9TpW7yQd/view) / [SVG](https://drive.google.com/file/d/1kUeXQYzJflQNYh-d-3wy69FchOIJu1aa/view) · sem fundo [PNG](https://drive.google.com/file/d/1UA-mLub8cTTkfP85EbnYchKL41SUodWX/view) / [SVG](https://drive.google.com/file/d/1_O7eTN3R2ERmX4-tUbKRXmm5-C8-r0Ut/view)
+- **Brand kit Canva:** IBTED (kAGgyurGvcc)
+
+### Modelos de design
+| Formato | Link do modelo (Canva) | Observações |
+|---|---|---|
+| Carrossel | | |
+| Estático | | |
+| Capa de Reels | | |
+| Story | | |
+
+Já existente: Canva: modelo "Estático notícia" (buscar "IBTED" no Canva).
+
+### Modelos de vídeo
+| Tipo | Estrutura (gancho → desenvolvimento → CTA) | Duração | Referência |
+|---|---|---|---|
+| | | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Copy de referência
+Legendas aprovadas que funcionaram bem (colar texto + data + link do post).
+
 ## Histórico / aprendizados
 Relatórios antigos no Drive: 07.25 e 08.25 (análise de métricas), AGOSTO 2026.

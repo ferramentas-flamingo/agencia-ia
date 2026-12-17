@@ -2,7 +2,7 @@
 
 - **profileId mLabs:** ext_NzQyNDQ4Mw.t2WugT7YlyzK8A33-CCBHN
 - **Pasta no Drive:** https://drive.google.com/drive/folders/1_c3kzwJafCNdUxlQ0_jQg_Yxusmp1lZj (nenhum doc estratégico encontrado na pasta em 11/12/2026)
-- **Brand kit Canva:** (nome/link)
+- **Brand kit Canva:** ver "Pacote de produção"
 - **Responsável na agência:**
 - **Contato do cliente / quem aprova:**
 - **Frequência:** proposta de 2 vídeos por semana, a mesma peça em Instagram, TikTok, Facebook e LinkedIn, sem pausas longas (proposta a partir do mLabs, validar). Real: 15 Reels no Instagram em 90 dias, cerca de 1,2 por semana.
@@ -79,6 +79,35 @@ Período analisado: **12/09/2026 a 11/12/2026** (90 dias). Fonte: mLabs (list_pu
   - Quinta: 08:45 e 14:00
   - Sexta: 14:00 e 21:30
   - Sábado e domingo: 08:00 e 20:00
+
+## Pacote de produção
+> Preenchido ao longo do tempo. Sempre que a equipe aprovar um modelo novo, registrar aqui (regra de memória).
+
+### Identidade visual
+- **Status:** ❌ não encontrada no Drive nem como brand kit no Canva — equipe precisa subir a pasta "IDENTIDADE VISUAL" na pasta do cliente
+- **Cores:** (a preencher)
+- **Fontes:** (a preencher)
+- **Logos:** (link da pasta no Drive)
+
+### Modelos de design
+| Formato | Link do modelo (Canva) | Observações |
+|---|---|---|
+| Carrossel | | |
+| Estático | | |
+| Capa de Reels | | |
+| Story | | |
+
+Já existente: Canva: peças já existentes (buscar "NBA" no Canva).
+
+### Modelos de vídeo
+| Tipo | Estrutura (gancho → desenvolvimento → CTA) | Duração | Referência |
+|---|---|---|---|
+| | | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Copy de referência
+Legendas aprovadas que funcionaram bem (colar texto + data + link do post).
 
 ## Histórico / aprendizados
 - Solução de ambiente com benefício de rotina (cozinha integrada, quarto escuro) é o que mais gera alcance e salvamentos (proposta a partir do mLabs, validar).

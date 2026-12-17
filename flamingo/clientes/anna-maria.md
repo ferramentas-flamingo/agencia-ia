@@ -2,7 +2,7 @@
 
 - **profileId mLabs:** ext_NzQyNDQ3Nw.B_N0BUU5SVQEdddc_wjdXG
 - **Pasta no Drive:** https://drive.google.com/drive/folders/1nov9PGMIHxlKtBdjPxvCu0fgmoFfbCm_ (nenhum doc estratégico encontrado na pasta em 11/12/2026)
-- **Brand kit Canva:** (nome/link)
+- **Brand kit Canva:** ver "Pacote de produção"
 - **Responsável na agência:**
 - **Contato do cliente / quem aprova:**
 - **Frequência:** proposta de 2 Reels por semana (seg e qui), mais retomada de 1 carrossel quinzenal (proposta a partir do mLabs, validar). Real hoje: cerca de 2 Reels/semana desde 29/09/2026.
@@ -75,6 +75,35 @@ Período analisado: **12/09/2026 a 11/12/2026** (90 dias). Fonte: mLabs (list_pu
   - Quinta: 11:30 e 19:00
   - Sexta: 11:30 e 14:00
   - Sábado e domingo: 09:30 e 20:00
+
+## Pacote de produção
+> Preenchido ao longo do tempo. Sempre que a equipe aprovar um modelo novo, registrar aqui (regra de memória).
+
+### Identidade visual
+- **Status:** ❌ não encontrada no Drive nem como brand kit no Canva — equipe precisa subir a pasta "IDENTIDADE VISUAL" na pasta do cliente
+- **Cores:** (a preencher)
+- **Fontes:** (a preencher)
+- **Logos:** (link da pasta no Drive)
+
+### Modelos de design
+| Formato | Link do modelo (Canva) | Observações |
+|---|---|---|
+| Carrossel | | |
+| Estático | | |
+| Capa de Reels | | |
+| Story | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Modelos de vídeo
+| Tipo | Estrutura (gancho → desenvolvimento → CTA) | Duração | Referência |
+|---|---|---|---|
+| | | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Copy de referência
+Legendas aprovadas que funcionaram bem (colar texto + data + link do post).
 
 ## Histórico / aprendizados
 - O que performou melhor foram as listas de peças com apelo de "bom gosto" e as soluções práticas de cozinha (proposta a partir do mLabs, validar).

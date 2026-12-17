@@ -28,5 +28,18 @@ Palavras proibidas, temas sensíveis, regras do conselho de classe (CFM, CRO, CR
 ## Datas importantes
 Aniversário da empresa, campanhas, sazonalidade.
 
+## Pacote de produção
+### Identidade visual
+- **Pasta no Drive:** (link da pasta IDENTIDADE VISUAL)
+- **Cores:** (hex)
+- **Fontes:**
+- **Logos:** (links)
+### Modelos de design
+Carrossel / estático / capa de Reels / story — link do modelo no Canva.
+### Modelos de vídeo
+Tipo, estrutura (gancho → desenvolvimento → CTA), duração, referência.
+### Copy de referência
+Legendas aprovadas que funcionaram.
+
 ## Histórico / aprendizados
 O que funcionou, o que não funcionou (atualizar após cada relatório mensal).

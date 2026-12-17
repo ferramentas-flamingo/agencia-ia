@@ -3,7 +3,7 @@
 - **profileId mLabs:** ext_NzQ1MDY2NA.zGC6y5RVMU6OfPgggUx5_T
 - **Pasta no Drive:** https://drive.google.com/drive/folders/1O37zcL1HoY9YOwe-FixAFej5VIk7bIe4
   - Doc encontrado: [Inspiracoes](https://docs.google.com/document/d/1JTlY9XZdGTGhbLlsdnuUvOzghuq3MSHlV_K5o8zh8og), uma lista de links de vídeos de referência do TikTok, sem texto estratégico.
-- **Brand kit Canva:** (nome/link)
+- **Brand kit Canva:** ver "Pacote de produção"
 - **Responsável na agência:**
 - **Contato do cliente / quem aprova:**
 - **Frequência:** proposta de 3 posts por semana (qui ou sex com Reel, sáb com carrossel-guia, dom com foto de atmosfera), mais stories de disponibilidade (proposta a partir do mLabs, validar). Real: cerca de 2,5 posts por semana.
@@ -73,6 +73,35 @@ Período analisado: **12/09/2026 a 11/12/2026** (90 dias). Fonte: mLabs (list_pu
   - Sexta: 11:30 e 16:30
   - Sábado: 11:30 e 17:30
   - Domingo: 09:30 e 19:30
+
+## Pacote de produção
+> Preenchido ao longo do tempo. Sempre que a equipe aprovar um modelo novo, registrar aqui (regra de memória).
+
+### Identidade visual
+- **Status:** ⚠️ sem pasta de identidade no Drive da Flamingo — existe brand kit no Canva: **KAIROS** (kAGvHD0F3rU)
+- **Cores:** (a preencher a partir do brand kit / pasta no Drive)
+- **Fontes:** (a preencher)
+- **Logos:** (link da pasta no Drive)
+
+### Modelos de design
+| Formato | Link do modelo (Canva) | Observações |
+|---|---|---|
+| Carrossel | | |
+| Estático | | |
+| Capa de Reels | | |
+| Story | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Modelos de vídeo
+| Tipo | Estrutura (gancho → desenvolvimento → CTA) | Duração | Referência |
+|---|---|---|---|
+| | | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Copy de referência
+Legendas aprovadas que funcionaram bem (colar texto + data + link do post).
 
 ## Histórico / aprendizados
 - Carrossel utilitário de viagem é o formato campeão, com mais salvamentos e compartilhamentos (proposta a partir do mLabs, validar).

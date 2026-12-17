@@ -2,7 +2,7 @@
 
 - **profileId mLabs:** ext_NzQ1NjE0Ng.nHiIUVLk-vdvnPUriFBSU8
 - **Pasta no Drive:** https://drive.google.com/drive/folders/1QgiHToYwn8fYcgUA-bO7L5zJ-GsO16Le (nenhum doc estratégico encontrado na pasta em 11/12/2026)
-- **Brand kit Canva:** (nome/link)
+- **Brand kit Canva:** ver "Pacote de produção"
 - **Responsável na agência:**
 - **Contato do cliente / quem aprova:** Dra. Bárbara Reis Krämmer (validar)
 - **Frequência:** proposta de manter cerca de 2 Reels e 1 carrossel por semana (proposta a partir do mLabs, validar). Real: cerca de 2,4 posts por semana no Instagram.
@@ -79,6 +79,35 @@ Período analisado: **12/09/2026 a 11/12/2026** (90 dias). Fonte: mLabs (list_pu
   - Quinta: 11:30 e 15:00
   - Sexta: 09:30 e 13:00
   - Sábado e domingo: 08:30 e 19:00
+
+## Pacote de produção
+> Preenchido ao longo do tempo. Sempre que a equipe aprovar um modelo novo, registrar aqui (regra de memória).
+
+### Identidade visual
+- **Status:** ⚠️ sem pasta de identidade no Drive da Flamingo — existe brand kit no Canva: **Dra Barbara** (kAHQkgJazJw)
+- **Cores:** (a preencher a partir do brand kit / pasta no Drive)
+- **Fontes:** (a preencher)
+- **Logos:** (link da pasta no Drive)
+
+### Modelos de design
+| Formato | Link do modelo (Canva) | Observações |
+|---|---|---|
+| Carrossel | | |
+| Estático | | |
+| Capa de Reels | | |
+| Story | | |
+
+Já existente: Canva: capas de Reels já existentes (buscar "Dra Barbara" no Canva).
+
+### Modelos de vídeo
+| Tipo | Estrutura (gancho → desenvolvimento → CTA) | Duração | Referência |
+|---|---|---|---|
+| | | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Copy de referência
+Legendas aprovadas que funcionaram bem (colar texto + data + link do post).
 
 ## Histórico / aprendizados
 - Conteúdo que tranquiliza os pais sobre crescimento e sono gera muito compartilhamento (proposta a partir do mLabs, validar).

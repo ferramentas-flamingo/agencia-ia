@@ -40,5 +40,34 @@ Cada obra publicada deve trazer, quando disponível: ambiente, material, acabame
 ## Referências
 Decolores, Cosentino, ABIROCHAS, Natural Stone Institute.
 
+## Pacote de produção
+> Preenchido ao longo do tempo. Sempre que a equipe aprovar um modelo novo, registrar aqui (regra de memória).
+
+### Identidade visual
+- **Status:** ❌ não encontrada no Drive nem como brand kit no Canva — equipe precisa subir a pasta "IDENTIDADE VISUAL" na pasta do cliente
+- **Cores:** (a preencher)
+- **Fontes:** (a preencher)
+- **Logos:** (link da pasta no Drive)
+
+### Modelos de design
+| Formato | Link do modelo (Canva) | Observações |
+|---|---|---|
+| Carrossel | | |
+| Estático | | |
+| Capa de Reels | | |
+| Story | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Modelos de vídeo
+| Tipo | Estrutura (gancho → desenvolvimento → CTA) | Duração | Referência |
+|---|---|---|---|
+| | | | |
+
+Já existente: Ver quadros fixos em "Pilares de conteúdo" acima.
+
+### Copy de referência
+Legendas aprovadas que funcionaram bem (colar texto + data + link do post).
+
 ## Histórico / aprendizados
 (atualizar após cada relatório mensal)

@@ -32,5 +32,34 @@ Primeira pessoa, **acolhedora, honesta e didática**: explica o mecanismo de for
 - Normas do CFM: **sem promessa de resultado, sem antes e depois sensacionalista, sem preço**, sempre reforçar avaliação individual.
 - Sempre citar riscos e limites quando falar de procedimento.
 
+## Pacote de produção
+> Preenchido ao longo do tempo. Sempre que a equipe aprovar um modelo novo, registrar aqui (regra de memória).
+
+### Identidade visual
+- **Status:** ❌ não encontrada no Drive nem como brand kit no Canva — equipe precisa subir a pasta "IDENTIDADE VISUAL" na pasta do cliente
+- **Cores:** (a preencher)
+- **Fontes:** (a preencher)
+- **Logos:** (link da pasta no Drive)
+
+### Modelos de design
+| Formato | Link do modelo (Canva) | Observações |
+|---|---|---|
+| Carrossel | | |
+| Estático | | |
+| Capa de Reels | | |
+| Story | | |
+
+Já existente: (nenhum registrado ainda)
+
+### Modelos de vídeo
+| Tipo | Estrutura (gancho → desenvolvimento → CTA) | Duração | Referência |
+|---|---|---|---|
+| | | | |
+
+Já existente: Ver estrutura de roteiro em "Tom de voz" acima (base: roteiros de dez/2026).
+
+### Copy de referência
+Legendas aprovadas que funcionaram bem (colar texto + data + link do post).
+
 ## Histórico / aprendizados
 (atualizar após cada relatório mensal)
